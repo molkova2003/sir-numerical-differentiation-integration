@@ -1,0 +1,11 @@
+.venv/
+venv/
+.idea/
+.vscode/
+__pycache__/
+*.py[cod]
+.DS_Store
+__MACOSX/
+.ipynb_checkpoints/
+.env
+*.zip
